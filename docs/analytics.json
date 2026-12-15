@@ -1,26 +1,32 @@
 {
-  "generated_at": "2026-12-15T04:45:58.275401+00:00",
+  "generated_at": "2026-12-15T15:06:22.291553+00:00",
   "last_run": {
-    "timestamp": null,
-    "status": null,
-    "run_id": "49465565106",
-    "run_number": "30",
+    "timestamp": "2026-12-15T15:06:21.820559+00:00",
+    "status": "ok",
+    "run_id": "49571249616",
+    "run_number": "146",
     "actor": "SamxJames",
     "signals_fired": 0,
     "blocked_total": 0,
     "blocked_trend_filter": 0,
     "blocked_rsi_overbought": 0
   },
-  "last_run_status": null,
+  "last_run_status": "ok",
   "signal_log": {
-    "available": false,
-    "last_run": null,
-    "last_run_status": null,
+    "available": true,
+    "last_run": "2026-12-15T15:06:21.820559+00:00",
+    "last_run_status": "ok",
     "signals_fired": 0,
     "stop_losses_triggered": 0,
     "blocked_reasons": {},
     "total_blocked": 0,
-    "today_evaluated": [],
+    "today_evaluated": [
+      "SPY",
+      "QQQ",
+      "GLD",
+      "AAPL",
+      "NVDA"
+    ],
     "today_signals": [],
     "filter_blocks_30d": {
       "trend_sma": 0,
@@ -49,7 +55,13 @@
     }
   },
   "open_positions": [],
-  "today_evaluated": [],
+  "today_evaluated": [
+    "SPY",
+    "QQQ",
+    "GLD",
+    "AAPL",
+    "NVDA"
+  ],
   "today_signals": [],
   "filter_blocks_30d": {
     "trend_sma": 0,
@@ -199,7 +211,7 @@
       },
       {
         "date": "2026-12-01",
-        "equity": 45815.91,
+        "equity": 45543.71,
         "holding": "VEU"
       }
     ],
@@ -226,12 +238,12 @@
       },
       {
         "date": "2026-12-01",
-        "equity": 46796.1
+        "equity": 46780.0
       }
     ],
-    "cagr": -18.83,
-    "spy_cagr": -14.62,
-    "total_return_pct": -8.37
+    "cagr": -19.98,
+    "spy_cagr": -14.69,
+    "total_return_pct": -8.91
   },
   "health": {},
   "zero_trades": true,
