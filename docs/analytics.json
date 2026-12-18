@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T23:52:45.074963+00:00",
+  "generated_at": "2026-12-18T23:53:37.580619+00:00",
   "last_run": {
-    "timestamp": "2026-12-17T23:52:44.674234+00:00",
+    "timestamp": "2026-12-18T23:53:37.222217+00:00",
     "status": "ok",
-    "run_id": "50187085488",
-    "run_number": "149",
+    "run_id": "50413769989",
+    "run_number": "150",
     "actor": "SamxJames",
     "signals_fired": 0,
     "blocked_total": 0,
@@ -14,7 +14,7 @@
   "last_run_status": "ok",
   "signal_log": {
     "available": true,
-    "last_run": "2026-12-17T23:52:44.674234+00:00",
+    "last_run": "2026-12-18T23:53:37.222217+00:00",
     "last_run_status": "ok",
     "signals_fired": 0,
     "stop_losses_triggered": 0,
@@ -97,11 +97,11 @@
     "max_drawdown_pct": 0.0,
     "equity_curve": [
       {
-        "date": "2026-11-17",
+        "date": "2026-11-18",
         "equity": 100000.0
       },
       {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "equity": 100000.0
       }
     ],
@@ -114,11 +114,11 @@
       "max_drawdown_pct": 0.0,
       "equity_curve": [
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "equity": 100000.0
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "equity": 100000.0
         }
       ]
@@ -132,11 +132,11 @@
       "max_drawdown_pct": 0.0,
       "equity_curve": [
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "equity": 100000.0
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "equity": 100000.0
         }
       ]
@@ -211,7 +211,7 @@
       },
       {
         "date": "2026-12-01",
-        "equity": 46457.12,
+        "equity": 45598.15,
         "holding": "VEU"
       }
     ],
@@ -238,23 +238,23 @@
       },
       {
         "date": "2026-12-01",
-        "equity": 48252.8
+        "equity": 48806.35
       }
     ],
-    "cagr": -16.09,
-    "spy_cagr": -8.14,
-    "total_return_pct": -7.09
+    "cagr": -19.75,
+    "spy_cagr": -5.61,
+    "total_return_pct": -8.8
   },
   "health": {},
   "zero_trades": true,
   "reason": "trades_live.csv not found",
   "equity_curve": [
     {
-      "date": "2026-11-17",
+      "date": "2026-11-18",
       "equity": 100000.0
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "equity": 100000.0
     }
   ]
