@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-01",
+  "generated_at": "2027-01-01",
   "windows": [
     {
       "train_start": "2004-11-18",
@@ -14,12 +14,12 @@
       },
       "train_metrics": {
         "win_rate": 40.0,
-        "sharpe": 2.5186725127642804,
+        "sharpe": 2.5186731106597895,
         "trades": 50
       },
       "validate_metrics": {
         "win_rate": 28.57142857142857,
-        "sharpe": 0.1456010741119749,
+        "sharpe": 0.14559233052404347,
         "trades": 14
       },
       "promoted": false
@@ -37,12 +37,12 @@
       },
       "train_metrics": {
         "win_rate": 37.28813559322034,
-        "sharpe": 2.376202671336673,
+        "sharpe": 2.3761991284500787,
         "trades": 59
       },
       "validate_metrics": {
         "win_rate": 37.5,
-        "sharpe": -0.20229082782330834,
+        "sharpe": -0.20228854683811134,
         "trades": 16
       },
       "promoted": false
@@ -60,12 +60,12 @@
       },
       "train_metrics": {
         "win_rate": 38.18181818181819,
-        "sharpe": 2.501896953366314,
+        "sharpe": 2.501895869962232,
         "trades": 55
       },
       "validate_metrics": {
         "win_rate": 16.666666666666664,
-        "sharpe": -3.532819761082668,
+        "sharpe": -3.532832766677857,
         "trades": 12
       },
       "promoted": false
@@ -83,12 +83,12 @@
       },
       "train_metrics": {
         "win_rate": 43.39622641509434,
-        "sharpe": 2.5142492582503384,
+        "sharpe": 2.5142467609016075,
         "trades": 53
       },
       "validate_metrics": {
         "win_rate": 50.0,
-        "sharpe": 0.48296664384681853,
+        "sharpe": 0.482966263983572,
         "trades": 6
       },
       "promoted": true
@@ -106,12 +106,12 @@
       },
       "train_metrics": {
         "win_rate": 47.45762711864407,
-        "sharpe": 2.697697993482243,
+        "sharpe": 2.6976960383597017,
         "trades": 59
       },
       "validate_metrics": {
         "win_rate": 37.5,
-        "sharpe": 0.36559967922347303,
+        "sharpe": 0.3656013662938354,
         "trades": 16
       },
       "promoted": false
@@ -129,12 +129,12 @@
       },
       "train_metrics": {
         "win_rate": 40.32258064516129,
-        "sharpe": 3.2826997321534352,
+        "sharpe": 3.2827005771405027,
         "trades": 62
       },
       "validate_metrics": {
         "win_rate": 21.73913043478261,
-        "sharpe": -1.4972255109615789,
+        "sharpe": -1.4972356565255327,
         "trades": 23
       },
       "promoted": false
@@ -152,12 +152,12 @@
       },
       "train_metrics": {
         "win_rate": 38.23529411764706,
-        "sharpe": 2.619261680392255,
+        "sharpe": 2.6192663485927317,
         "trades": 68
       },
       "validate_metrics": {
         "win_rate": 25.0,
-        "sharpe": -1.5064894652994356,
+        "sharpe": -1.5064731729609213,
         "trades": 16
       },
       "promoted": false
@@ -175,12 +175,12 @@
       },
       "train_metrics": {
         "win_rate": 44.44444444444444,
-        "sharpe": 2.087447790594071,
+        "sharpe": 2.0874499381511153,
         "trades": 54
       },
       "validate_metrics": {
         "win_rate": 42.857142857142854,
-        "sharpe": -1.5054481379499303,
+        "sharpe": -1.5054516668353175,
         "trades": 7
       },
       "promoted": false
@@ -198,12 +198,12 @@
       },
       "train_metrics": {
         "win_rate": 41.935483870967744,
-        "sharpe": 1.6696670977722574,
+        "sharpe": 1.6696670788338792,
         "trades": 31
       },
       "validate_metrics": {
         "win_rate": 50.0,
-        "sharpe": 0.7194588609075827,
+        "sharpe": 0.7194527864473886,
         "trades": 6
       },
       "promoted": true
@@ -221,12 +221,12 @@
       },
       "train_metrics": {
         "win_rate": 43.47826086956522,
-        "sharpe": 2.029330382133375,
+        "sharpe": 2.0293299709506627,
         "trades": 46
       },
       "validate_metrics": {
         "win_rate": 25.0,
-        "sharpe": -1.165855355908856,
+        "sharpe": -1.1658609091271541,
         "trades": 16
       },
       "promoted": false
@@ -244,12 +244,12 @@
       },
       "train_metrics": {
         "win_rate": 29.78723404255319,
-        "sharpe": 1.687468667055252,
+        "sharpe": 1.687467713742376,
         "trades": 47
       },
       "validate_metrics": {
         "win_rate": 28.57142857142857,
-        "sharpe": -0.044377354701083775,
+        "sharpe": -0.04437915421740179,
         "trades": 7
       },
       "promoted": false
@@ -267,12 +267,12 @@
       },
       "train_metrics": {
         "win_rate": 51.724137931034484,
-        "sharpe": 2.4314548107795155,
+        "sharpe": 2.431453953300446,
         "trades": 29
       },
       "validate_metrics": {
         "win_rate": 14.285714285714285,
-        "sharpe": -1.3577340156167526,
+        "sharpe": -1.357726420608024,
         "trades": 7
       },
       "promoted": false
@@ -290,12 +290,12 @@
       },
       "train_metrics": {
         "win_rate": 47.368421052631575,
-        "sharpe": 2.2565218771265303,
+        "sharpe": 2.256523362916782,
         "trades": 38
       },
       "validate_metrics": {
         "win_rate": 9.090909090909092,
-        "sharpe": -7.129742075210616,
+        "sharpe": -7.1297407204527525,
         "trades": 11
       },
       "promoted": false
@@ -313,12 +313,12 @@
       },
       "train_metrics": {
         "win_rate": 47.22222222222222,
-        "sharpe": 2.1574902909220355,
+        "sharpe": 2.15749090888644,
         "trades": 36
       },
       "validate_metrics": {
         "win_rate": 23.076923076923077,
-        "sharpe": -0.04539442737558856,
+        "sharpe": -0.045390293689016904,
         "trades": 13
       },
       "promoted": false
@@ -336,12 +336,12 @@
       },
       "train_metrics": {
         "win_rate": 43.18181818181818,
-        "sharpe": 2.190331660108626,
+        "sharpe": 2.1903317319004225,
         "trades": 44
       },
       "validate_metrics": {
         "win_rate": 33.33333333333333,
-        "sharpe": 0.2647152758744841,
+        "sharpe": 0.26471654335256734,
         "trades": 3
       },
       "promoted": false
@@ -359,13 +359,36 @@
       },
       "train_metrics": {
         "win_rate": 38.095238095238095,
-        "sharpe": 2.4242156632317933,
+        "sharpe": 2.424214594578985,
         "trades": 63
       },
       "validate_metrics": {
         "win_rate": 0.0,
-        "sharpe": -25.209130931311375,
+        "sharpe": -25.21191904115883,
         "trades": 3
+      },
+      "promoted": false
+    },
+    {
+      "train_start": "2020-11-18",
+      "train_end": "2025-11-18",
+      "validate_end": "2026-11-18",
+      "best_params": {
+        "fast_period": 10,
+        "slow_period": 60,
+        "trend_sma_period": 100,
+        "rsi_overbought": 70,
+        "stop_loss_pct": 1.5
+      },
+      "train_metrics": {
+        "win_rate": 37.93103448275862,
+        "sharpe": 2.190739342481949,
+        "trades": 58
+      },
+      "validate_metrics": {
+        "win_rate": 25.0,
+        "sharpe": 0.2039814703002632,
+        "trades": 12
       },
       "promoted": false
     }
@@ -380,5 +403,5 @@
   "consensus_windows": 1,
   "min_promoted_windows": 3,
   "promoted_count": 2,
-  "total_windows": 16
+  "total_windows": 17
 }
